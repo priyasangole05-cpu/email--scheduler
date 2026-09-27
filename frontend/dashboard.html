@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Dashboard</h1>
+      <button id="logoutBtn">Log out</button>
+    </div>
+
+    <div class="card">
+      <h2>Compose scheduled email</h2>
+      <form id="composeForm">
+        <input type="email" id="to_email" placeholder="To" required>
+        <input type="text" id="subject" placeholder="Subject" required>
+        <textarea id="body" placeholder="Body" required></textarea>
+        <label>Send at:</label>
+        <input type="datetime-local" id="send_at" required>
+        <button type="submit">Schedule</button>
+      </form>
+      <p id="composeMsg" class="msg"></p>
+    </div>
+
+    <div class="card">
+      <h2>Scheduled</h2>
+      <table id="scheduledTable">
+        <thead><tr><th>To</th><th>Subject</th><th>Send At</th><th>Status</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Sent / Failed</h2>
+      <table id="sentTable">
+        <thead><tr><th>To</th><th>Subject</th><th>Status</th><th>Preview</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
